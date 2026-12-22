@@ -133,3 +133,11 @@ pnpm format
 - **Cost**: One billable request total (caller + callee CPU summed)
 - **Simplicity**: No need to manage secrets, rotate tokens, or handle TLS certs internally
 - **Maintainability**: Centralized logic, easy updates without redeploying callers
+
+## License scope
+
+Earlier Apache-2.0 grants remain valid. New qualifying contributions are
+source-available under Policy B. It excludes Anthropic and prohibits direct
+or indirect submission of covered material to Anthropic services, including
+Claude and Claude Code. See [LICENSE](LICENSE) for the exact scope,
+exceptions, baseline and both sets of terms.
